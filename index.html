@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Website</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #fff3e0, #ffe0b2);
+            color: #333;
+            min-height: 100vh;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.8rem;
+            color: #d32f2f;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            font-size: 1.3rem;
+            color: #e65100;
+            margin-bottom: 40px;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+        .feature-btn {
+            background: white;
+            border: 2px solid #ff9800;
+            color: #d32f2f;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .feature-btn:hover {
+            background: #ff9800;
+            color: white;
+            transform: scale(1.08);
+        }
+        .feedback-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+            overflow: hidden;
+            transition: all 0.4s;
+        }
+        .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+        }
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 20px;
+        }
+        .card h3 {
+            margin: 10px 0 8px 0;
+            color: #d32f2f;
+            font-size: 1.4rem;
+        }
+        .card p {
+            color: #555;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🍔 Tasty Feedback</h1>
+        <p class="subtitle">Hamare customers ki pasandida dishes</p>
+
+        <div class="features">
+            <button class="feature-btn">🚀 Fast Delivery</button>
+            <button class="feature-btn">🥗 Fresh Food</button>
+            <button class="feature-btn">📱 Easy Order</button>
+            <button class="feature-btn">😋 Quality Taste</button>
+        </div>
+
+        <div class="feedback-grid">
+            <div class="card">
+                <img src="https://picsum.photos/id/292/600/400" alt="Fried Chicken">
+                <div class="card-content">
+                    <h3>Fried Chicken</h3>
+                    <p>Very tasty and crispy. Bahut crunchy aur flavorful!</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/id/1080/600/400" alt="Burger">
+                <div class="card-content">
+                    <h3>Burger</h3>
+                    <p>Hot and delicious. Juicy patty ke saath perfect!</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/id/201/600/400" alt="Pizza">
+                <div class="card-content">
+                    <h3>Pizza</h3>
+                    <p>Cheesy and yummy. Cheese pull dekh ke dil khush ho jata hai!</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/id/431/600/400" alt="French Fries">
+                <div class="card-content">
+                    <h3>French Fries</h3>
+                    <p>Crispy and golden. Perfect snack with ketchup!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
